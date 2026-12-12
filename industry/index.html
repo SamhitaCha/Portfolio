@@ -58,10 +58,20 @@ figcaption b{font-weight:600}
 figcaption span{font-family:var(--mono);font-size:12px;color:var(--ink-2);padding-top:2px}
 
 .project{margin-bottom:40px}
+.lead{color:var(--ink-2);font-size:17px;margin:-8px 0 20px}
+.cmp{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:8px;align-items:center}
+.cmp .media{aspect-ratio:4/3}
+.rowlabel{font-family:var(--mono);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-2);writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
+.collabel{font-weight:600;font-size:15px;padding-top:2px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:28px 0}
+.stats div{background:#fff;padding:20px 22px;border-top:3px solid var(--teal)}
+.stats b{display:block;font-size:clamp(24px,2.6vw,34px);font-weight:600;color:var(--teal)}
+.stats span{font-size:14px;color:var(--ink-2)}
+@media (max-width:760px){.stats{grid-template-columns:1fr}.cmp{gap:4px}}
 .project .g2,.project .g3{margin-top:8px}
 
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:stretch}
-.about img{width:100%;height:100%;min-height:360px;max-height:640px;object-fit:cover;display:block}
+.about img{width:100%;height:100%;min-height:360px;max-height:560px;object-fit:cover;object-position:center 20%;display:block}
 .about-text{background:#fff;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:18px}
 .about-text h2{font-size:clamp(28px,3.4vw,44px);font-weight:600}
 .about-text p{color:var(--ink-2);font-size:17px;max-width:480px}
@@ -140,15 +150,28 @@ footer a{color:#DCE6EA}
 
 <section id="capture">
 <div class="wrap">
-<div class="head"><h2>Photogrammetry &amp; Gaussian splatting</h2><p class="label">Thesis · <span class="ph">[Thesis title]</span></p></div>
-<div class="g2">
-<figure><div class="ph-img square"><strong>Image placeholder</strong><span>Photogrammetry result</span></div><figcaption><b>Photogrammetry</b><span>Editable mesh</span></figcaption></figure>
-<figure><div class="ph-img square"><strong>Image placeholder</strong><span>Gaussian splat result</span></div><figcaption><b>Gaussian splatting</b><span>Photoreal, real-time</span></figcaption></figure>
+<div class="head"><h2>Photogrammetry vs Gaussian splatting</h2><p class="label">Thesis · DAE 2025–26</p></div>
+<p class="lead">My graduation research: the same objects scanned both ways and tested in Unreal Engine 5.</p>
+<div class="cmp">
+<p class="rowlabel">Gaussian splat</p>
+<figure><img src="images/pig-splat.jpg" alt="Gaussian splat of a plush pig toy" class="media"></figure>
+<figure><img src="images/console-splat.jpg" alt="Gaussian splat of a handheld console" class="media"></figure>
+<figure><img src="images/soap-splat.jpg" alt="Gaussian splat of a soap bottle" class="media"></figure>
+<p class="rowlabel">Photogrammetry</p>
+<figure><img src="images/pig-photogrammetry.jpg" alt="Photogrammetry mesh of a plush pig toy" class="media"></figure>
+<figure><img src="images/console-photogrammetry.jpg" alt="Photogrammetry mesh of a handheld console" class="media"></figure>
+<figure><img src="images/soap-photogrammetry.jpg" alt="Photogrammetry mesh of a soap bottle" class="media"></figure>
+<span></span><p class="collabel">Matte</p><p class="collabel">Reflective</p><p class="collabel">Translucent</p>
 </div>
-<div class="g3" style="margin-top:8px">
-<div class="ph-img"><strong>Image</strong><span>Capture setup</span></div>
-<div class="ph-img"><strong>Image</strong><span>Point cloud</span></div>
-<div class="ph-img"><strong>Image</strong><span>Close-up comparison</span></div>
+<div class="stats">
+<div><b>8&times; smaller</b><span>3 MB splat vs 25 MB mesh</span></div>
+<div><b>~90 FPS</b><span>Stable in Unreal Engine 5</span></div>
+<div><b>Cleaner</b><span>Reflective &amp; see-through surfaces</span></div>
+</div>
+<div class="g3">
+<figure><img src="images/console-reflections.jpg" alt="Close-up of crisp reflections on the console buttons in the splat" class="media"><figcaption><b>Crisp reflections</b><span>Splat close-up</span></figcaption></figure>
+<figure><img src="images/bag-splat-unreal.jpg" alt="Sequined bag splat running in Unreal Engine" class="media"><figcaption><b>Sequined bag</b><span>Splat in Unreal</span></figcaption></figure>
+<figure><img src="images/splat-cleanup-unreal.jpg" alt="Cleaning up a splat in Unreal Engine" class="media"><figcaption><b>Splat cleanup</b><span>Unreal Engine</span></figcaption></figure>
 </div>
 </div>
 </section>
@@ -160,7 +183,7 @@ footer a{color:#DCE6EA}
 <p class="label">About</p>
 <h2>Hi, I'm Samhita.</h2>
 <p>3D artist trained at DAE in Kortrijk, Belgium, specialising in accurate models and reality capture.</p>
-<div class="chips"><span>Blender</span><span>Maya</span><span>Houdini</span><span>Unreal Engine</span><span>Substance 3D</span><span class="ph">[Photogrammetry software]</span><span class="ph">[Splatting software]</span></div>
+<div class="chips"><span>Blender</span><span>Maya</span><span>Houdini</span><span>Unreal Engine</span><span>Substance 3D</span><span>Polycam</span><span>Luma AI</span></div>
 </div>
 </div>
 </section>
