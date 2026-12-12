@@ -27,7 +27,7 @@ p{margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
 .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal)}
 .section{padding:104px 0}
-.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px;align-items:end;margin-bottom:56px}
+.section-head{display:grid;grid-template-columns:1fr;gap:24px 64px;align-items:end;margin-bottom:56px}
 .section-head h2{font-size:clamp(34px,4.2vw,52px);font-weight:600;margin-top:12px}
 .section-head p{color:var(--ink-2);font-size:18px}
 @media (max-width:820px){.section-head{grid-template-columns:1fr}}
@@ -130,8 +130,8 @@ nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}nav a{color:var(--ink-2)
 .transfer{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
 .transfer article{background:var(--white);border:1px solid var(--line)}
 .transfer img{aspect-ratio:16/10}
-.transfer .t-body{padding:22px 22px 26px}
-.transfer h3{font-size:19px;font-weight:600;margin-bottom:6px}
+.transfer .t-body{padding:18px 22px}
+.transfer h3{font-size:18px;font-weight:600}
 .transfer p{font-size:15px;color:var(--ink-2);margin-bottom:10px}
 .transfer .why{font-family:var(--mono);font-size:12.5px;color:var(--teal);letter-spacing:0.02em}
 
@@ -189,7 +189,7 @@ footer a{color:#DCE6EA}
 <div>
 <p class="eyebrow">3D for pharma, life sciences &amp; manufacturing</p>
 <h1><em>Digital twins</em> and product 3D.</h1>
-<p class="lede">3D artist in Antwerp, Belgium. I make accurate 3D models of products, equipment and spaces for pharma and manufacturing.</p>
+<p class="lede">3D models of products, equipment and spaces. Based in Antwerp, Belgium.</p>
 <div class="ctas"><a href="#contact" class="btn">Discuss a project</a><a href="#work" class="btn-ghost">See the work</a></div>
 </div>
 <div class="ph-img"><strong>Render placeholder</strong><span>Hero render: product or facility twin, 4:3</span></div>
@@ -199,7 +199,6 @@ footer a{color:#DCE6EA}
 
 <section class="intro">
 <div class="wrap">
-<p>I can model, scan and render products, lab equipment and facilities, then bring them into real-time scenes for training, planning and marketing.</p>
 <div class="chips"><span>Digital twins</span><span>Product modelling</span><span>Photogrammetry</span><span>Gaussian splatting</span><span>Product renders</span></div>
 </div>
 </section>
@@ -210,11 +209,11 @@ footer a{color:#DCE6EA}
 <div class="rc-copy">
 <p class="eyebrow">Specialism</p>
 <h2>Photogrammetry &amp; Gaussian splatting</h2>
-<p>My thesis compared these two ways of turning photos into 3D. Photogrammetry gives an editable mesh. Gaussian splatting gives a photoreal scene that runs in real time, even in a browser.</p>
+<p>Turning photos into accurate 3D. The subject of my thesis.</p>
 <div class="thesis">
 <p class="eyebrow">From my thesis</p>
 <h3 class="ph">[Thesis title]</h3>
-<p><span class="ph">[One or two sentences: what you tested and what you found.]</span></p>
+<p><span class="ph">[One sentence on what you found.]</span></p>
 </div>
 </div>
 <div class="rc-media">
@@ -232,7 +231,7 @@ footer a{color:#DCE6EA}
 <div class="wrap">
 <div class="section-head">
 <div><p class="eyebrow">Selected work</p><h2>Projects</h2></div>
-<p>Digital twins and product visualisation.</p>
+
 </div>
 
 <article class="project">
@@ -241,7 +240,7 @@ footer a{color:#DCE6EA}
 <p class="eyebrow">IND-01 · <span class="ph">[Type, e.g. Product twin]</span></p>
 <h3 class="ph">[Project title]</h3>
 <p class="tags"><span class="ph">[Tools]</span></p>
-<p><span class="ph">[One or two sentences about the project.]</span></p>
+<p><span class="ph">[One short line.]</span></p>
 </div>
 </article>
 
@@ -251,7 +250,7 @@ footer a{color:#DCE6EA}
 <p class="eyebrow">IND-02 · <span class="ph">[Type, e.g. Facility walkthrough]</span></p>
 <h3 class="ph">[Project title]</h3>
 <p class="tags"><span class="ph">[Tools]</span></p>
-<p><span class="ph">[One or two sentences about the project.]</span></p>
+<p><span class="ph">[One short line.]</span></p>
 </div>
 </article>
 
@@ -261,7 +260,7 @@ footer a{color:#DCE6EA}
 <p class="eyebrow">IND-03 · <span class="ph">[Type, e.g. Reality capture]</span></p>
 <h3 class="ph">[Project title]</h3>
 <p class="tags"><span class="ph">[Tools]</span></p>
-<p><span class="ph">[One or two sentences about the project.]</span></p>
+<p><span class="ph">[One short line.]</span></p>
 </div>
 </article>
 
@@ -269,15 +268,15 @@ footer a{color:#DCE6EA}
 <div class="transfer">
 <article>
 <img src="../images/4b2f24b9e1d13e513d4a95d49db26179.jpg" alt="Procedurally generated container stack on a turntable" class="media">
-<div class="t-body"><h3>Procedural layout tool</h3><p>A Houdini tool that builds whole layouts from a simple box.</p></div>
+<div class="t-body"><h3>Procedural layout tool</h3></div>
 </article>
 <article>
 <img src="../images/1d8c69d6974d23cd1daf47c760a56c9f.jpg" alt="Vintage hand-crank drill" class="media">
-<div class="t-body"><h3>Hand drill</h3><p>Detailed hard-surface model of a real mechanical tool.</p></div>
+<div class="t-body"><h3>Hand drill</h3></div>
 </article>
 <article>
 <img src="../images/07255336c4d107c64ae7db6c113bb5c9.jpg" alt="Vintage wooden coffee grinder" class="media">
-<div class="t-body"><h3>Coffee grinder</h3><p>Realistic materials, viewable in 3D on <a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab">Sketchfab</a>.</p></div>
+<div class="t-body"><h3>Coffee grinder</h3></div>
 </article>
 </div>
 </div>
@@ -289,7 +288,7 @@ footer a{color:#DCE6EA}
 <div>
 <p class="eyebrow">About</p>
 <h2>Hi, I'm Samhita.</h2>
-<p>I'm a 3D artist trained at Howest Digital Arts and Entertainment (DAE) in Kortrijk, Belgium. I build procedural tools in Houdini, model detailed props and light scenes in Unreal Engine. My thesis on photogrammetry and Gaussian splatting got me into capturing real objects accurately, which is what I now want to do for industry.</p>
+<p>3D artist trained at DAE in Kortrijk, Belgium, specialising in accurate models and reality capture.</p>
 <div class="tools">
 <div><h4>Modelling &amp; texturing</h4><ul><li>Blender</li><li>Maya</li><li>Substance 3D Painter</li><li>Substance 3D Designer</li></ul></div>
 <div><h4>Procedural &amp; real-time</h4><ul><li>Houdini</li><li>Unreal Engine</li><li>Photoshop</li></ul></div>
@@ -303,7 +302,6 @@ footer a{color:#DCE6EA}
 <div class="wrap">
 <p class="eyebrow">Contact</p>
 <h2>Need something in 3D?</h2>
-<p>I'm open for freelance projects and jobs in Belgium or remote.</p>
 <div class="links">
 <a href="mailto:samhita241@gmail.com" class="primary">samhita241@gmail.com</a>
 <a href="https://www.linkedin.com/in/samhita-chattopadhyay-44bb97336/">LinkedIn</a>
