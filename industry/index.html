@@ -71,6 +71,13 @@ nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}nav a{color:var(--ink-2)
 .strip .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center;padding-top:26px;padding-bottom:26px;font-family:var(--mono);font-size:14px;letter-spacing:0.06em}
 .strip b{color:var(--amber);font-weight:500;text-transform:uppercase;letter-spacing:0.14em}
 
+/* intro */
+.intro{background:var(--ink);color:#E6EDF0}
+.intro .wrap{padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between}
+.intro p{font-size:19px;max-width:700px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--mono);font-size:13px}
+.chips span{border:1px solid #3D5668;padding:6px 10px}
+.rc-copy h2{font-size:clamp(32px,4vw,46px);font-weight:600;margin:12px 0 18px}
 /* services */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
 .card{background:var(--white);padding:32px 28px 36px}
@@ -100,7 +107,7 @@ nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}nav a{color:var(--ink-2)
 .pipeline li::before{content:counter(step,decimal-leading-zero);font-family:var(--mono);color:var(--teal);font-size:15px;padding-top:2px}
 .pipeline h4{margin:0 0 4px;font-size:17px;font-weight:600}
 .pipeline p{font-size:15px;color:var(--ink-2)}
-.thesis{margin-top:40px;background:var(--mint);padding:32px;border-top:4px solid var(--teal)}
+.thesis{margin-top:28px;background:var(--mint);padding:32px;border-top:4px solid var(--teal)}
 .thesis h3{font-size:22px;font-weight:600;margin:10px 0 12px}
 .thesis p{color:var(--ink-2);margin-bottom:12px}
 .thesis ul{margin:12px 0 0;padding-left:20px;color:var(--ink-2)}
@@ -171,7 +178,7 @@ footer a{color:#DCE6EA}
 <header>
 <div class="wrap">
 <a href="#top" class="brand">Samhita Chattopadhyay<span>Digital twins · Product 3D</span></a>
-<nav><a href="#services">Services</a><a href="#reality-capture">Reality capture</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav><a href="#reality-capture">Reality capture</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div>
 </header>
 
@@ -181,86 +188,33 @@ footer a{color:#DCE6EA}
 <div class="wrap hero-grid">
 <div>
 <p class="eyebrow">3D for pharma, life sciences &amp; manufacturing</p>
-<h1>Accurate <em>digital twins</em> of your products, equipment and facilities.</h1>
-<p class="lede">I build precise 3D models of real things, from a single medical device to a full cleanroom, using CAD data, photogrammetry and Gaussian splatting. You get assets you can render, walk through, train on and present.</p>
+<h1><em>Digital twins</em> and product 3D.</h1>
+<p class="lede">3D artist in Antwerp, Belgium. I make accurate 3D models of products, equipment and spaces for pharma and manufacturing.</p>
 <div class="ctas"><a href="#contact" class="btn">Discuss a project</a><a href="#work" class="btn-ghost">See the work</a></div>
-<div class="specs">
-<div><b>Based in</b><span>Antwerp, Belgium</span></div>
-<div><b>Works in</b><span>Real-time &amp; offline</span></div>
-<div><b>Specialism</b><span>Reality capture</span></div>
-</div>
 </div>
 <div class="ph-img"><strong>Render placeholder</strong><span>Hero render: product or facility twin, 4:3</span></div>
 </div>
 </section>
 
-<div class="strip"><div class="wrap"><b>Built for</b><span>Pharma &amp; biotech</span><span>Medical devices</span><span>Lab &amp; cleanroom equipment</span><span>Packaging</span><span>Industrial manufacturing</span></div></div>
 
-<section id="services" class="section">
+<section class="intro">
 <div class="wrap">
-<div class="section-head">
-<div><p class="eyebrow">Services</p><h2>What I can build for you</h2></div>
-<p>Four ways I help technical teams, marketing and training departments get more out of 3D. Each one can stand alone or feed into the next.</p>
-</div>
-<div class="cards">
-<div class="card"><p class="num">01</p><h3>Digital twins</h3><p>True-to-scale 3D replicas of production lines, labs, cleanrooms and equipment, ready for planning, review and interactive walkthroughs.</p>
-<ul><li>Facility &amp; line layouts</li><li>Equipment twins</li><li>Interactive walkthroughs in Unreal Engine</li></ul></div>
-<div class="card"><p class="num">02</p><h3>Product modelling</h3><p>Clean, accurate models of devices, packaging and components, from CAD files, drawings or the physical product itself.</p>
-<ul><li>Medical &amp; drug-delivery devices</li><li>Primary &amp; secondary packaging</li><li>Exploded views &amp; cutaways</li></ul></div>
-<div class="card"><p class="num">03</p><h3>Reality capture</h3><p>Photogrammetry and Gaussian splatting to digitise existing objects and spaces fast, when there is no CAD or the real thing matters more.</p>
-<ul><li>Object &amp; room scanning</li><li>Mesh cleanup &amp; retopology</li><li>Gaussian splat scenes for the web</li></ul></div>
-<div class="card"><p class="num">04</p><h3>Visualisation</h3><p>Photoreal stills, animations and real-time scenes for launches, sales teams, trade fairs and training.</p>
-<ul><li>Product renders &amp; turntables</li><li>Mechanism animations</li><li>Real-time demos &amp; configurators</li></ul></div>
-</div>
-</div>
-</section>
-
-<section class="section usecases">
-<div class="wrap">
-<div class="section-head">
-<div><p class="eyebrow">Use cases</p><h2>Where a twin earns its keep</h2></div>
-<p>Typical projects where a precise 3D model saves time, travel or a physical prototype.</p>
-</div>
-<div class="uc">
-<div class="uc-item"><h3>GMP &amp; operator training</h3><p>Let new staff walk a cleanroom or learn a machine's steps before they ever gown up, without stopping production.</p></div>
-<div class="uc-item"><h3>Layout &amp; change planning</h3><p>Test where new equipment fits, check clearances and review flows with stakeholders in a shared 3D model.</p></div>
-<div class="uc-item"><h3>Device launches &amp; marketing</h3><p>Show how an autoinjector, inhaler or diagnostic device works with clean renders and animations, before production samples exist.</p></div>
-<div class="uc-item"><h3>Remote site tours</h3><p>Capture a facility once and let auditors, partners or sales prospects explore it from anywhere.</p></div>
-<div class="uc-item"><h3>Documentation &amp; SOPs</h3><p>Exploded views and step-by-step visuals that make instructions and procedures easier to follow.</p></div>
-<div class="uc-item"><h3>Trade fairs &amp; sales tools</h3><p>Interactive real-time scenes that let sales teams demo large equipment without shipping it.</p></div>
-</div>
+<p>I can model, scan and render products, lab equipment and facilities, then bring them into real-time scenes for training, planning and marketing.</p>
+<div class="chips"><span>Digital twins</span><span>Product modelling</span><span>Photogrammetry</span><span>Gaussian splatting</span><span>Product renders</span></div>
 </div>
 </section>
 
 <section id="reality-capture" class="section">
 <div class="wrap">
-<div class="section-head">
-<div><p class="eyebrow">Specialism</p><h2>Reality capture: photogrammetry &amp; Gaussian splatting</h2></div>
-<p>I researched both techniques in depth for my thesis. That means I know which one to pick for a job, how to capture for it, and where each one breaks down.</p>
-</div>
 <div class="rc-grid">
 <div class="rc-copy">
-<p>Photogrammetry turns hundreds of overlapping photos into a textured 3D mesh. Gaussian splatting uses the same kind of photos to train a scene made of millions of soft, coloured points, which captures reflections, fine detail and lighting that meshes struggle with.</p>
-<div class="compare">
-<div><h4>Photogrammetry</h4><p>Gives a measurable mesh you can edit, retopologise, texture and use in any 3D tool or engine.</p></div>
-<div><h4>Gaussian splatting</h4><p>Gives photoreal, view-dependent scenes that render in real time, even in a web browser.</p></div>
-</div>
-<ol class="pipeline">
-<li><div><h4>Plan &amp; capture</h4><p>Camera path, lighting and coverage planned for the object or space. <span class="ph">[Your capture gear, e.g. camera, turntable, drone]</span></p></div></li>
-<li><div><h4>Process</h4><p>Photo alignment and reconstruction. <span class="ph">[Software you used, e.g. RealityCapture, Metashape, Postshot]</span></p></div></li>
-<li><div><h4>Clean up &amp; optimise</h4><p>Remove noise and floaters, retopologise meshes, bake textures and set real-world scale.</p></div></li>
-<li><div><h4>Deliver</h4><p>As a clean mesh for CAD and engines, a splat scene for real-time viewing, or both.</p></div></li>
-</ol>
+<p class="eyebrow">Specialism</p>
+<h2>Photogrammetry &amp; Gaussian splatting</h2>
+<p>My thesis compared these two ways of turning photos into 3D. Photogrammetry gives an editable mesh. Gaussian splatting gives a photoreal scene that runs in real time, even in a browser.</p>
 <div class="thesis">
 <p class="eyebrow">From my thesis</p>
 <h3 class="ph">[Thesis title]</h3>
-<p><span class="ph">[Two or three sentences on the research question: what you compared or tested, and why it matters.]</span></p>
-<p><span class="ph">[What you captured and how: the objects or scenes, number of photos, conditions.]</span></p>
-<ul>
-<li><span class="ph">[Key finding 1, e.g. which method handled reflective or transparent surfaces better]</span></li>
-<li><span class="ph">[Key finding 2, e.g. capture time vs. quality trade-off]</span></li>
-<li><span class="ph">[Key finding 3, e.g. what this means for industrial use]</span></li>
-</ul>
+<p><span class="ph">[One or two sentences: what you tested and what you found.]</span></p>
 </div>
 </div>
 <div class="rc-media">
@@ -278,7 +232,7 @@ footer a{color:#DCE6EA}
 <div class="wrap">
 <div class="section-head">
 <div><p class="eyebrow">Selected work</p><h2>Projects</h2></div>
-<p>Industry projects and studies in digital twins and product visualisation.</p>
+<p>Digital twins and product visualisation.</p>
 </div>
 
 <article class="project">
@@ -286,8 +240,8 @@ footer a{color:#DCE6EA}
 <div class="body">
 <p class="eyebrow">IND-01 · <span class="ph">[Type, e.g. Product twin]</span></p>
 <h3 class="ph">[Project title]</h3>
-<p class="tags"><span class="ph">[Tools, e.g. Blender · Substance · Unreal Engine]</span></p>
-<p><span class="ph">[What it is, who it was for, and what problem the model solved.]</span></p>
+<p class="tags"><span class="ph">[Tools]</span></p>
+<p><span class="ph">[One or two sentences about the project.]</span></p>
 </div>
 </article>
 
@@ -297,7 +251,7 @@ footer a{color:#DCE6EA}
 <p class="eyebrow">IND-02 · <span class="ph">[Type, e.g. Facility walkthrough]</span></p>
 <h3 class="ph">[Project title]</h3>
 <p class="tags"><span class="ph">[Tools]</span></p>
-<p><span class="ph">[What it is, who it was for, and what problem the model solved.]</span></p>
+<p><span class="ph">[One or two sentences about the project.]</span></p>
 </div>
 </article>
 
@@ -307,42 +261,25 @@ footer a{color:#DCE6EA}
 <p class="eyebrow">IND-03 · <span class="ph">[Type, e.g. Reality capture]</span></p>
 <h3 class="ph">[Project title]</h3>
 <p class="tags"><span class="ph">[Tools]</span></p>
-<p><span class="ph">[What it is, who it was for, and what problem the model solved.]</span></p>
+<p><span class="ph">[One or two sentences about the project.]</span></p>
 </div>
 </article>
 
-<p class="subhead">Earlier work that shows the same skills</p>
+<p class="subhead">Related earlier work</p>
 <div class="transfer">
 <article>
 <img src="../images/4b2f24b9e1d13e513d4a95d49db26179.jpg" alt="Procedurally generated container stack on a turntable" class="media">
-<div class="t-body"><h3>Procedural layout tool</h3><p>A Houdini tool inside Unreal Engine that builds a full container settlement from a simple box.</p><p class="why">→ Rule-based layouts &amp; configurators</p></div>
+<div class="t-body"><h3>Procedural layout tool</h3><p>A Houdini tool that builds whole layouts from a simple box.</p></div>
 </article>
 <article>
 <img src="../images/1d8c69d6974d23cd1daf47c760a56c9f.jpg" alt="Vintage hand-crank drill" class="media">
-<div class="t-body"><h3>Hand drill</h3><p>A mechanical hand drill with knurled steel, gears and worn paint, modelled and textured true to the real object.</p><p class="why">→ Hard-surface &amp; mechanism accuracy</p></div>
+<div class="t-body"><h3>Hand drill</h3><p>Detailed hard-surface model of a real mechanical tool.</p></div>
 </article>
 <article>
 <img src="../images/07255336c4d107c64ae7db6c113bb5c9.jpg" alt="Vintage wooden coffee grinder" class="media">
-<div class="t-body"><h3>Coffee grinder</h3><p>A hand-crank grinder with wood, cast iron and brass materials, viewable in 3D on Sketchfab.</p><p class="why">→ Realistic materials &amp; web 3D viewers</p></div>
+<div class="t-body"><h3>Coffee grinder</h3><p>Realistic materials, viewable in 3D on <a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab">Sketchfab</a>.</p></div>
 </article>
 </div>
-</div>
-</section>
-
-<section id="process" class="section process">
-<div class="wrap">
-<div class="section-head">
-<div><p class="eyebrow">Process</p><h2>How a project runs</h2></div>
-<p>Clear steps, review points you can sign off on, and files that fit your existing tools.</p>
-</div>
-<div class="steps">
-<div><b>01</b><h3>Brief</h3><p>What the model is for, who uses it, and the level of detail it needs.</p></div>
-<div><b>02</b><h3>Source data</h3><p>CAD files, drawings, photos or an on-site capture session.</p></div>
-<div><b>03</b><h3>Build</h3><p>Modelling, texturing and set-up for real-world scale and accuracy.</p></div>
-<div><b>04</b><h3>Review</h3><p>Check-ins with your team to verify the details before final output.</p></div>
-<div><b>05</b><h3>Deliver</h3><p>Renders, real-time scenes or source files in the formats you need.</p></div>
-</div>
-<div class="deliver"><b>Delivery formats</b><span>FBX</span><span>OBJ</span><span>glTF / GLB</span><span>USD</span><span>Splat (.ply)</span><span>Unreal Engine project</span><span>4K stills &amp; video</span></div>
 </div>
 </section>
 
@@ -352,8 +289,7 @@ footer a{color:#DCE6EA}
 <div>
 <p class="eyebrow">About</p>
 <h2>Hi, I'm Samhita.</h2>
-<p>I'm a 3D artist trained at Howest Digital Arts and Entertainment (DAE) in Kortrijk, Belgium. My background is in real-time 3D: building procedural tools in Houdini, modelling detailed hard-surface props and lighting scenes in Unreal Engine.</p>
-<p>My thesis on photogrammetry and Gaussian splatting showed me how much value there is in capturing the real world accurately. I now bring that precision to pharma, life sciences and manufacturing, from Antwerp, in the middle of one of Europe's biggest life-sciences regions.</p>
+<p>I'm a 3D artist trained at Howest Digital Arts and Entertainment (DAE) in Kortrijk, Belgium. I build procedural tools in Houdini, model detailed props and light scenes in Unreal Engine. My thesis on photogrammetry and Gaussian splatting got me into capturing real objects accurately, which is what I now want to do for industry.</p>
 <div class="tools">
 <div><h4>Modelling &amp; texturing</h4><ul><li>Blender</li><li>Maya</li><li>Substance 3D Painter</li><li>Substance 3D Designer</li></ul></div>
 <div><h4>Procedural &amp; real-time</h4><ul><li>Houdini</li><li>Unreal Engine</li><li>Photoshop</li></ul></div>
@@ -366,8 +302,8 @@ footer a{color:#DCE6EA}
 <section id="contact" class="section contact">
 <div class="wrap">
 <p class="eyebrow">Contact</p>
-<h2>Have a product, machine or facility you'd like in 3D?</h2>
-<p>Tell me what you need it for and I'll suggest the best way to capture or build it. I'm available for freelance projects and in-house roles in Belgium and remotely.</p>
+<h2>Need something in 3D?</h2>
+<p>I'm open for freelance projects and jobs in Belgium or remote.</p>
 <div class="links">
 <a href="mailto:samhita241@gmail.com" class="primary">samhita241@gmail.com</a>
 <a href="https://www.linkedin.com/in/samhita-chattopadhyay-44bb97336/">LinkedIn</a>
