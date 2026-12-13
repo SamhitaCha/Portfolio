@@ -90,17 +90,21 @@ section{padding:56px 0 0}
 .thumbs a:hover img{opacity:0.85}
 .subhead{font-family:var(--mono);font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);margin:32px 0 12px}
 
-.subhead-row{display:flex;justify-content:space-between;align-items:center;margin:32px 0 12px}
-.subhead-row .subhead{margin:0}
-.arrows{display:flex;gap:6px}
-.arrow{width:36px;height:36px;border:1px solid var(--ink);background:#fff;color:var(--ink);font-size:16px;cursor:pointer;border-radius:50%}
+.other-title{font-size:clamp(20px,2vw,24px);font-weight:600;margin:40px 0 14px}
+.carousel-wrap{display:grid;grid-template-columns:38px minmax(0,1fr) 38px;gap:12px;align-items:start;container-type:inline-size;margin:0 -50px}
+.carousel-wrap .arrow{margin-top:calc(((100cqw - 124px - 48px)/4)*0.3125 - 19px)}
+.arrow{width:38px;height:38px;border:1px solid var(--ink);background:#fff;color:var(--ink);font-size:16px;cursor:pointer;border-radius:50%}
 .arrow:hover{background:var(--ink);color:#fff}
 .carousel{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:2px}
 .carousel::-webkit-scrollbar{display:none}
 .carousel .card{scroll-snap-align:start}
 .carousel .media{aspect-ratio:16/10}
-@media (max-width:1100px){.carousel{grid-auto-columns:calc((100% - 32px)/3)}}
-@media (max-width:760px){.carousel{grid-auto-columns:calc((100% - 16px)/2)}}
+.carousel .card h3{font-size:17px}
+.carousel .card .tools{font-size:12.5px}
+.carousel .card p:not(.tools){font-size:15px}
+@media (max-width:1100px){.carousel{grid-auto-columns:calc((100% - 32px)/3)}.carousel-wrap .arrow{margin-top:calc(((100cqw - 124px - 32px)/3)*0.3125 - 19px)}}
+@media (max-width:760px){.carousel{grid-auto-columns:calc((100% - 16px)/2)}.carousel-wrap .arrow{margin-top:calc(((100cqw - 124px - 16px)/2)*0.3125 - 19px)}}
+@media (max-width:1600px){.carousel-wrap{margin:0}}
 @media (max-width:520px){.carousel{grid-auto-columns:85%}}
 /* reality capture */
 .capgrid{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:32px;align-items:start}
@@ -195,7 +199,9 @@ footer a{color:#DCE6EA}
 <div class="thumbs"><a href="images/tdp15-03-back-hopper.jpg"><img src="images/tdp15-03-back-hopper.jpg" alt="Back view with hopper" class="media" loading="lazy"></a><a href="images/tdp15-06-detail-punch-chute.jpg"><img src="images/tdp15-06-detail-punch-chute.jpg" alt="Punch and chute detail" class="media" loading="lazy"></a><a href="images/tdp15-07-detail-wheel-hub.jpg"><img src="images/tdp15-07-detail-wheel-hub.jpg" alt="Flywheel hub detail" class="media" loading="lazy"></a><a href="images/tdp15-09-detail-mechanism.jpg"><img src="images/tdp15-09-detail-mechanism.jpg" alt="Mechanism detail" class="media" loading="lazy"></a><a href="images/tdp15-08-clay-wire.jpg"><img src="images/tdp15-08-clay-wire.jpg" alt="Clay render with wireframe" class="media" loading="lazy"></a></div>
 </article>
 </div>
-<div class="subhead-row"><p class="subhead">Other work</p><div class="arrows"><button type="button" class="arrow" data-dir="-1" aria-label="Previous">&#8592;</button><button type="button" class="arrow" data-dir="1" aria-label="Next">&#8594;</button></div></div>
+<h3 class="other-title">Other work</h3>
+<div class="carousel-wrap">
+<button type="button" class="arrow" data-dir="-1" aria-label="Previous">&#8592;</button>
 <div class="carousel" id="other">
 <article class="card"><img src="../images/1d8c69d6974d23cd1daf47c760a56c9f.jpg" alt="Vintage hand-crank drill" class="media"><div class="body"><h3>Hand drill</h3><p class="tools">Blender · Substance 3D Painter</p><p>A mechanical hand drill modelled and textured true to the real object, down to the knurled steel and gears.</p></div></article>
 <article class="card"><a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab"><img src="../images/07255336c4d107c64ae7db6c113bb5c9.jpg" alt="Vintage wooden coffee grinder" class="media"></a><div class="body"><h3>Coffee grinder</h3><p class="tools">Blender · Substance 3D Painter</p><p>Wood, cast iron and brass materials on a hand-crank grinder. <a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab">View in 3D →</a></p></div></article>
@@ -205,6 +211,8 @@ footer a{color:#DCE6EA}
 <article class="card"><img src="../images/72139eb998da2d86e97ba10b94bf21a0.jpg" alt="Stilt houses on a procedural island" class="media" loading="lazy"><div class="body"><h3>Procedural Island</h3><p class="tools">Houdini · Unreal Engine</p><p>A tropical island whose terrain, layout and props are generated procedurally. <a href="https://www.artstation.com/artwork/3En0bm">ArtStation →</a></p></div></article>
 <article class="card"><img src="../images/013940f79c0d3978b8a335626cc19a14.jpg" alt="Alfira's bedroom environment" class="media" loading="lazy"><div class="body"><h3>Alfira’s Bedroom</h3><p class="tools">Blender · Unreal Engine</p><p>A full room where every prop was modelled and textured by me in about five days. <a href="https://www.artstation.com/artwork/x3OKRW">ArtStation →</a></p></div></article>
 <article class="card"><img src="../images/25774bca1afb96a57ff09b24d10ee54f.jpg" alt="RadiGuardGo!! title art" class="media" loading="lazy"><div class="body"><h3>RadiGuardGo!!</h3><p class="tools">Short film · Team of 5</p><p>A graduation short film made in 12 weeks with four teammates. <a href="https://www.youtube.com/watch?v=XFRSTsVc3T0">Watch →</a></p></div></article>
+</div>
+<button type="button" class="arrow" data-dir="1" aria-label="Next">&#8594;</button>
 </div>
 </div>
 </section>
