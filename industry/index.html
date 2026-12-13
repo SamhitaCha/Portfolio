@@ -72,6 +72,22 @@ section{padding:56px 0 0}
 .card .tools{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);margin:2px 0 8px}
 .card p{font-size:14px;color:var(--ink-2)}
 
+/* featured projects */
+.feature{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);margin-bottom:20px}
+.feature-img .media{aspect-ratio:16/9;height:100%}
+.feature-body{padding:22px 24px;display:flex;flex-direction:column;justify-content:center}
+.feature h3{font-size:22px;font-weight:600;margin:6px 0 2px}
+.feature .tools{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);margin-bottom:10px}
+.feature-body > p:not(.label):not(.tools){font-size:14.5px;color:var(--ink-2)}
+.specs{display:grid;grid-template-columns:auto auto 1fr;gap:4px 20px;margin:14px 0 12px}
+.specs b{display:block;font-size:16px;font-weight:600;color:var(--teal)}
+.specs span{font-size:11.5px;color:var(--ink-2);font-family:var(--mono)}
+.more{font-size:14px;font-weight:500}
+.thumbs{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:4px;border-top:1px solid var(--line)}
+.thumbs .media{aspect-ratio:16/9}
+.thumbs a:hover img{opacity:0.85}
+.subhead{font-family:var(--mono);font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);margin:32px 0 12px}
+@media (max-width:860px){.feature{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* thesis */
 .thesis{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:32px;align-items:start}
 @media (max-width:900px){.thesis{grid-template-columns:1fr}}
@@ -139,10 +155,32 @@ footer a{color:#DCE6EA}
 <section id="work">
 <div class="wrap">
 <div class="head"><h2>Work</h2></div>
+<article class="feature">
+<a href="images/yk160-01-hero.jpg" class="feature-img"><img src="images/yk160-01-hero.jpg" alt="YK-160 Oscillating Granulator render" class="media"></a>
+<div class="feature-body">
+<p class="label">Pharma equipment · Digital twin</p>
+<h3>YK-160 Oscillating Granulator</h3>
+<p class="tools">Blender · Cycles</p>
+<p>A stainless steel granulator used in tablet production, modelled at real-world scale from a reference photo. Detailed down to the rotor, discharge and control panel.</p>
+<div class="specs"><div><b>99k</b><span>Triangles</span></div><div><b>179</b><span>Parts</span></div><div><b>1209 × 837 × 1326</b><span>Size (mm)</span></div></div>
+<a href="images/yk160-presentation-sheet.jpg" class="more">View presentation sheet →</a>
+</div>
+<div class="thumbs"><a href="images/yk160-02-front-right.jpg"><img src="images/yk160-02-front-right.jpg" alt="Front right view" class="media" loading="lazy"></a><a href="images/yk160-06-detail-end-mechanism.jpg"><img src="images/yk160-06-detail-end-mechanism.jpg" alt="End mechanism detail" class="media" loading="lazy"></a><a href="images/yk160-09-detail-hopper-rotor.jpg"><img src="images/yk160-09-detail-hopper-rotor.jpg" alt="Hopper and rotor detail" class="media" loading="lazy"></a><a href="images/yk160-11-detail-controls.jpg"><img src="images/yk160-11-detail-controls.jpg" alt="Control panel detail" class="media" loading="lazy"></a><a href="images/yk160-08-clay-wire.jpg"><img src="images/yk160-08-clay-wire.jpg" alt="Clay render with wireframe" class="media" loading="lazy"></a></div>
+</article>
+<article class="feature">
+<a href="images/tdp15-01-hero.jpg" class="feature-img"><img src="images/tdp15-01-hero.jpg" alt="TDP-1.5 Single Punch Tablet Press render" class="media"></a>
+<div class="feature-body">
+<p class="label">Pharma equipment · Product model</p>
+<h3>TDP-1.5 Single Punch Tablet Press</h3>
+<p class="tools">Blender · Cycles</p>
+<p>A hand-operated tablet press, modelled at real-world scale from reference photos, down to the punch, chute and flywheel mechanism.</p>
+<div class="specs"><div><b>165k</b><span>Triangles</span></div><div><b>97</b><span>Parts</span></div><div><b>452 × 413 × 601</b><span>Size (mm)</span></div></div>
+<a href="images/tdp15-presentation-sheet.jpg" class="more">View presentation sheet →</a>
+</div>
+<div class="thumbs"><a href="images/tdp15-03-back-hopper.jpg"><img src="images/tdp15-03-back-hopper.jpg" alt="Back view with hopper" class="media" loading="lazy"></a><a href="images/tdp15-06-detail-punch-chute.jpg"><img src="images/tdp15-06-detail-punch-chute.jpg" alt="Punch and chute detail" class="media" loading="lazy"></a><a href="images/tdp15-07-detail-wheel-hub.jpg"><img src="images/tdp15-07-detail-wheel-hub.jpg" alt="Flywheel hub detail" class="media" loading="lazy"></a><a href="images/tdp15-09-detail-mechanism.jpg"><img src="images/tdp15-09-detail-mechanism.jpg" alt="Mechanism detail" class="media" loading="lazy"></a><a href="images/tdp15-08-clay-wire.jpg"><img src="images/tdp15-08-clay-wire.jpg" alt="Clay render with wireframe" class="media" loading="lazy"></a></div>
+</article>
+<p class="subhead">Earlier work</p>
 <div class="cards">
-<article class="card"><div class="ph-img"><strong>Render placeholder</strong></div><div class="body"><h3 class="ph">[Project 1 title]</h3><p class="tools"><span class="ph">[Tools]</span></p><p><span class="ph">[One or two sentences: what it is and what it was for.]</span></p></div></article>
-<article class="card"><div class="ph-img"><strong>Render placeholder</strong></div><div class="body"><h3 class="ph">[Project 2 title]</h3><p class="tools"><span class="ph">[Tools]</span></p><p><span class="ph">[One or two sentences: what it is and what it was for.]</span></p></div></article>
-<article class="card"><div class="ph-img"><strong>Render placeholder</strong></div><div class="body"><h3 class="ph">[Project 3 title]</h3><p class="tools"><span class="ph">[Tools]</span></p><p><span class="ph">[One or two sentences: what it is and what it was for.]</span></p></div></article>
 <article class="card"><img src="../images/1d8c69d6974d23cd1daf47c760a56c9f.jpg" alt="Vintage hand-crank drill" class="media"><div class="body"><h3>Hand drill</h3><p class="tools">Blender · Substance 3D Painter</p><p>A mechanical hand drill modelled and textured true to the real object, down to the knurled steel and gears.</p></div></article>
 <article class="card"><a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab"><img src="../images/07255336c4d107c64ae7db6c113bb5c9.jpg" alt="Vintage wooden coffee grinder" class="media"></a><div class="body"><h3>Coffee grinder</h3><p class="tools">Blender · Substance 3D Painter</p><p>Wood, cast iron and brass materials on a hand-crank grinder. <a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab">View in 3D →</a></p></div></article>
 <article class="card"><img src="../images/4b2f24b9e1d13e513d4a95d49db26179.jpg" alt="Procedurally generated container stack" class="media"><div class="body"><h3>Procedural layout tool</h3><p class="tools">Houdini Engine · Unreal Engine</p><p>A tool that builds a full layout from a simple box, the same idea behind fast, rule-based facility planning.</p></div></article>
