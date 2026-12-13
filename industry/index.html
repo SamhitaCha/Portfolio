@@ -12,13 +12,13 @@
   <img src="images/your-render.jpg" alt="..." class="media">
 -->
 <style>
-:root{--paper:#F5F4F0;--ink:#102A3A;--ink-2:#4A6070;--line:#D8DDDF;--teal:#0F7570;--teal-d:#0A5652;
+:root{--paper:#E9E7E0;--ink:#102A3A;--ink-2:#4A6070;--line:#D8DDDF;--teal:#0F7570;--teal-d:#0A5652;
   --mono:'IBM Plex Mono',ui-monospace,monospace;--sans:'IBM Plex Sans',system-ui,sans-serif;--pad:clamp(16px,3vw,40px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.5}
 a{color:var(--teal);text-decoration:none}a:hover{color:var(--teal-d)}
 h1,h2,h3,p{margin:0}
-.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.wrap{max-width:1480px;margin:0 auto;padding:0 var(--pad)}
 .label{font-family:var(--mono);font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2)}
 
 .ph{background:#FFF1B8;outline:1px dashed #C99A1E;padding:0 3px;color:#5A4300}
@@ -73,26 +73,40 @@ section{padding:56px 0 0}
 .card p{font-size:14px;color:var(--ink-2)}
 
 /* featured projects */
-.feature{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);margin-bottom:20px}
-.feature-img .media{aspect-ratio:16/9;height:100%}
-.feature-body{padding:22px 24px;display:flex;flex-direction:column;justify-content:center}
-.feature h3{font-size:22px;font-weight:600;margin:6px 0 2px}
-.feature .tools{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);margin-bottom:10px}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:980px){.features{grid-template-columns:1fr}}
+.feature{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line)}
+.feature-img .media{aspect-ratio:16/9}
+.feature-body{padding:18px 20px 16px}
+.feature h3{font-size:21px;font-weight:600;margin:4px 0 2px}
+.feature .tools{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);margin-bottom:8px}
 .feature-body > p:not(.label):not(.tools){font-size:14.5px;color:var(--ink-2)}
-.specs{display:grid;grid-template-columns:auto auto 1fr;gap:4px 20px;margin:14px 0 12px}
+.specs{display:grid;grid-template-columns:auto auto 1fr;gap:2px 20px;margin:12px 0 10px}
 .specs b{display:block;font-size:16px;font-weight:600;color:var(--teal)}
 .specs span{font-size:11.5px;color:var(--ink-2);font-family:var(--mono)}
 .more{font-size:14px;font-weight:500}
-.thumbs{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:4px;border-top:1px solid var(--line)}
+.thumbs{margin-top:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:4px;border-top:1px solid var(--line)}
 .thumbs .media{aspect-ratio:16/9}
 .thumbs a:hover img{opacity:0.85}
 .subhead{font-family:var(--mono);font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-2);margin:32px 0 12px}
-@media (max-width:860px){.feature{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
-/* thesis */
-.thesis{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:32px;align-items:start}
-@media (max-width:900px){.thesis{grid-template-columns:1fr}}
-.thesis h3{font-size:17px;font-weight:600;line-height:1.35;margin:6px 0 10px}
-.thesis p{color:var(--ink-2);font-size:14.5px;margin-bottom:12px}
+
+.subhead-row{display:flex;justify-content:space-between;align-items:center;margin:32px 0 12px}
+.subhead-row .subhead{margin:0}
+.arrows{display:flex;gap:6px}
+.arrow{width:36px;height:36px;border:1px solid var(--ink);background:#fff;color:var(--ink);font-size:16px;cursor:pointer;border-radius:50%}
+.arrow:hover{background:var(--ink);color:#fff}
+.carousel{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:2px}
+.carousel::-webkit-scrollbar{display:none}
+.carousel .card{scroll-snap-align:start}
+.carousel .media{aspect-ratio:16/10}
+@media (max-width:1100px){.carousel{grid-auto-columns:calc((100% - 32px)/3)}}
+@media (max-width:760px){.carousel{grid-auto-columns:calc((100% - 16px)/2)}}
+@media (max-width:520px){.carousel{grid-auto-columns:85%}}
+/* reality capture */
+.capgrid{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:32px;align-items:start}
+@media (max-width:900px){.capgrid{grid-template-columns:1fr}}
+.capgrid h3{font-size:17px;font-weight:600;line-height:1.35;margin:6px 0 10px}
+.capgrid p{color:var(--ink-2);font-size:14.5px;margin-bottom:12px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
 .stats div{background:#fff;padding:12px 12px 14px;border-top:3px solid var(--teal)}
 .stats b{display:block;font-size:20px;font-weight:600;color:var(--teal)}
@@ -122,7 +136,7 @@ footer a{color:#DCE6EA}
 <header>
 <div class="wrap">
 <a href="#top" class="brand">Samhita Chattopadhyay</a>
-<nav><a href="#work">Work</a><a href="#thesis">Thesis</a><a href="#contact">Contact</a></nav>
+<nav><a href="#work">Work</a><a href="#capture">Reality capture</a><a href="#contact">Contact</a></nav>
 </div>
 </header>
 
@@ -134,7 +148,7 @@ footer a{color:#DCE6EA}
 <div>
 <p class="label">3D artist · Antwerp, Belgium</p>
 <h1><em>Digital twins</em> and product 3D for pharma and manufacturing</h1>
-<p class="intro">I make accurate 3D models of products, equipment and spaces, from CAD or by scanning the real thing. Trained at DAE (Howest), with a thesis on photogrammetry and Gaussian splatting.</p>
+<p class="intro">I make accurate 3D models of products, equipment and spaces, from CAD or by scanning the real thing. Trained at DAE (Howest) in Kortrijk.</p>
 <div class="hero-row tools-row">
 <span class="chip">Blender</span><span class="chip">Houdini</span><span class="chip">Unreal Engine</span><span class="chip">Substance 3D</span><span class="chip">Maya</span><span class="chip">Polycam</span><span class="chip">Luma AI</span>
 </div>
@@ -155,6 +169,7 @@ footer a{color:#DCE6EA}
 <section id="work">
 <div class="wrap">
 <div class="head"><h2>Work</h2></div>
+<div class="features">
 <article class="feature">
 <a href="images/yk160-01-hero.jpg" class="feature-img"><img src="images/yk160-01-hero.jpg" alt="YK-160 Oscillating Granulator render" class="media"></a>
 <div class="feature-body">
@@ -179,24 +194,31 @@ footer a{color:#DCE6EA}
 </div>
 <div class="thumbs"><a href="images/tdp15-03-back-hopper.jpg"><img src="images/tdp15-03-back-hopper.jpg" alt="Back view with hopper" class="media" loading="lazy"></a><a href="images/tdp15-06-detail-punch-chute.jpg"><img src="images/tdp15-06-detail-punch-chute.jpg" alt="Punch and chute detail" class="media" loading="lazy"></a><a href="images/tdp15-07-detail-wheel-hub.jpg"><img src="images/tdp15-07-detail-wheel-hub.jpg" alt="Flywheel hub detail" class="media" loading="lazy"></a><a href="images/tdp15-09-detail-mechanism.jpg"><img src="images/tdp15-09-detail-mechanism.jpg" alt="Mechanism detail" class="media" loading="lazy"></a><a href="images/tdp15-08-clay-wire.jpg"><img src="images/tdp15-08-clay-wire.jpg" alt="Clay render with wireframe" class="media" loading="lazy"></a></div>
 </article>
-<p class="subhead">Earlier work</p>
-<div class="cards">
+</div>
+<div class="subhead-row"><p class="subhead">Other work</p><div class="arrows"><button type="button" class="arrow" data-dir="-1" aria-label="Previous">&#8592;</button><button type="button" class="arrow" data-dir="1" aria-label="Next">&#8594;</button></div></div>
+<div class="carousel" id="other">
 <article class="card"><img src="../images/1d8c69d6974d23cd1daf47c760a56c9f.jpg" alt="Vintage hand-crank drill" class="media"><div class="body"><h3>Hand drill</h3><p class="tools">Blender · Substance 3D Painter</p><p>A mechanical hand drill modelled and textured true to the real object, down to the knurled steel and gears.</p></div></article>
 <article class="card"><a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab"><img src="../images/07255336c4d107c64ae7db6c113bb5c9.jpg" alt="Vintage wooden coffee grinder" class="media"></a><div class="body"><h3>Coffee grinder</h3><p class="tools">Blender · Substance 3D Painter</p><p>Wood, cast iron and brass materials on a hand-crank grinder. <a href="https://sketchfab.com/3d-models/coffee-grinder-dae-gap-2024-134f2fc27db44e618a933c85966777ab">View in 3D →</a></p></div></article>
 <article class="card"><img src="../images/4b2f24b9e1d13e513d4a95d49db26179.jpg" alt="Procedurally generated container stack" class="media"><div class="body"><h3>Procedural layout tool</h3><p class="tools">Houdini Engine · Unreal Engine</p><p>A tool that builds a full layout from a simple box, the same idea behind fast, rule-based facility planning.</p></div></article>
+
+<article class="card"><img src="../images/643e4459f94c091522546e8b4d0c9f0f.jpg" alt="Steampunk cannon" class="media" loading="lazy"><div class="body"><h3>Steampunk Cannon</h3><p class="tools">Blender · Substance 3D</p><p>An original game-ready prop inspired by Victorian machinery, kept to 37k triangles. <a href="https://www.artstation.com/artwork/8BqrOn">ArtStation →</a></p></div></article>
+<article class="card"><img src="../images/72139eb998da2d86e97ba10b94bf21a0.jpg" alt="Stilt houses on a procedural island" class="media" loading="lazy"><div class="body"><h3>Procedural Island</h3><p class="tools">Houdini · Unreal Engine</p><p>A tropical island whose terrain, layout and props are generated procedurally. <a href="https://www.artstation.com/artwork/3En0bm">ArtStation →</a></p></div></article>
+<article class="card"><img src="../images/013940f79c0d3978b8a335626cc19a14.jpg" alt="Alfira's bedroom environment" class="media" loading="lazy"><div class="body"><h3>Alfira’s Bedroom</h3><p class="tools">Blender · Unreal Engine</p><p>A full room where every prop was modelled and textured by me in about five days. <a href="https://www.artstation.com/artwork/x3OKRW">ArtStation →</a></p></div></article>
+<article class="card"><img src="../images/25774bca1afb96a57ff09b24d10ee54f.jpg" alt="RadiGuardGo!! title art" class="media" loading="lazy"><div class="body"><h3>RadiGuardGo!!</h3><p class="tools">Short film · Team of 5</p><p>A graduation short film made in 12 weeks with four teammates. <a href="https://www.youtube.com/watch?v=XFRSTsVc3T0">Watch →</a></p></div></article>
 </div>
 </div>
 </section>
 
-<section id="thesis">
+<section id="capture">
 <div class="wrap">
-<div class="head"><h2>Thesis: Gaussian splatting vs photogrammetry</h2><p class="label">DAE graduation work · 2025–26</p></div>
-<div class="thesis">
+<div class="head"><h2>Reality capture</h2><p class="label">Photogrammetry · Gaussian splatting</p></div>
+<div class="capgrid">
 <div>
-<h3>Evaluating Gaussian Splatting as a Real-Time Asset Representation: A Comparative Study with Mesh-Based Photogrammetry</h3>
-<p>I scanned a matte, a reflective and a translucent object both ways and tested them in Unreal Engine 5 for workflow, performance and visual quality.</p>
-<p>Splats were smaller, faster to capture and handled shiny and see-through surfaces better. Meshes stayed sharper up close and easier to relight. The two work best side by side.</p>
-<div class="stats">
+<h3>Need a real object in 3D fast? I can scan it.</h3>
+<p>I capture products and equipment with both photogrammetry and Gaussian splatting, and know which one suits the job.</p>
+<p>Photogrammetry gives a clean mesh you can measure, edit and relight. Gaussian splatting is great for shiny steel and glass, like vials or machine parts, and loads light enough for the web.</p>
+<p class="label" style="margin:18px 0 0">From my own tests</p>
+<div class="stats" style="margin-top:8px">
 <div><b>8× smaller</b><span>3 MB splat vs 25 MB mesh</span></div>
 <div><b>~90 FPS</b><span>Stable in Unreal Engine 5</span></div>
 <div><b>Cleaner</b><span>On reflective &amp; translucent surfaces</span></div>
@@ -244,5 +266,10 @@ footer a{color:#DCE6EA}
 </div>
 </footer>
 
+<script>
+document.querySelectorAll('.arrow').forEach(function(b){b.addEventListener('click',function(){
+var c=document.getElementById('other'),card=c.querySelector('.card'),step=card.offsetWidth+16;
+c.scrollBy({left:step*Number(b.dataset.dir),behavior:'smooth'});});});
+</script>
 </body>
 </html>
